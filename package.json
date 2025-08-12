@@ -1,0 +1,27 @@
+{
+    "name": "nytimes-story",
+    "version": "1.0.0",
+    "description": "Vue 3 TypeScript story project with GSAP vertical scrolling",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vue-tsc && vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "gsap": "^3.12.2",
+        "scrollama": "^3.2.0",
+        "vue": "^3.3.4",
+        "vue-router": "^4.2.4"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^4.3.4",
+        "@vue/tsconfig": "^0.4.0",
+        "autoprefixer": "^10.4.21",
+        "postcss": "^8.5.6",
+        "tailwindcss": "^3.4.17",
+        "typescript": "^5.1.6",
+        "vite": "^4.4.9",
+        "vue-tsc": "^2.2.12"
+    }
+}

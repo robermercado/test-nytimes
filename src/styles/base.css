@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+    height: 100%;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: #F5F5ED;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+}
+
+:root {
+    --accent-1: #667eea;
+    --accent-2: #764ba2;
+    --accent-3: #4a7c59;
+    --magsans: 'Inter', sans-serif;
+}
+
+.scrollama__debug-step {
+    @apply !border-0;
+}
+
+.scrollama__debug-step>p {
+    @apply !border-0;
+}
